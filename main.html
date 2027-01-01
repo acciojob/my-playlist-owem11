@@ -1,16 +1,81 @@
+
 <!DOCTYPE html>
-
-<html>
-
+<html lang="en">
 <head>
-	<link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Playlist</title>
+
+    <style>
+        body {
+            background-color: rgb(204, 204, 204);
+            font-family: Arial, sans-serif;
+        }
+
+        h1, h2 {
+            text-align: center;
+        }
+
+        ul {
+            background-color: white;
+            border: 2px solid black;
+            border-radius: 10px;
+            padding: 30px 20px;
+            margin: 40px 20px 0;
+        }
+
+        li {
+            list-style-type: none;
+            margin: 10px 0;
+        }
+
+        a {
+            text-decoration-line: none;
+            color: black;
+        }
+
+        .player_one, .player_two {
+            background-color: rgb(255, 255, 255);
+            padding: 20px;
+            border-radius: 10px;
+            border: 2px solid black;
+            width: 80%;
+            margin: 25px auto;
+        }
+
+        video, audio {
+            width: 100%;
+        }
+    </style>
 </head>
 
 <body>
-	<!-- the entire body must be written by student -->
-    <script type="text/javascript" src="./script.js">
-</script>
+
+    <h1>My Playlist</h1>
+
+    <ul>
+        <li><a href="https://www.pagalworld.com.se/files/download/id/64630" target="_blank">Song 1</a></li>
+        <li><a href="https://www.pagalworld.com.se/files/download/id/64630" target="_blank">Song 2</a></li>
+        <li><a href="https://www.pagalworld.com.se/files/download/id/64630" target="_blank">Song 3</a></li>
+        <li><a href="https://www.pagalworld.com.se/files/download/id/64630" target="_blank">Song 4</a></li>
+        <li><a href="https://www.pagalworld.com.se/files/download/id/64630" target="_blank">Song 5</a></li>
+    </ul>
+
+    <h2>Now Playing...</h2>
+
+    <div class="player_one">
+        <video controls>
+            <source src="https://www.w3schools.com/tags/movie.mp4" type="video/mp4">
+        </video>
+
+        <h2>MP3 songs</h2>
+
+        <p>Maan Meri Jaan</p>
+
+        <audio class="player_two" controls>
+            <source src="https://www.pagalworld.com.se/files/download/id/64630" type="audio/mpeg">
+        </audio>
+    </div>
 
 </body>
-
 </html>
